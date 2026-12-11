@@ -30,6 +30,10 @@ python pipeline.py --to INR
 
 python pipeline.py --from EUR --to INR,GBP --days 7
 
+## Tests
+
+python -m unittest -v
+
 
 
 Options:
